@@ -1,0 +1,343 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Womb's Zygote",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base": {
+		"surfaceGravity": 12,
+		"surfaceSize": 90,
+		"hasMapMarker": false,
+		"ambientLight": 0.5
+	},
+	"Orbit": {
+		"semiMajorAxis": 0,
+		"primaryBody": "WombDIM",
+		"isTidallyLocked": true,
+		"showOrbitLine": false,
+		"isMoon": false,
+		"eccentricity" : 0.9
+	},
+	"HeightMap": {
+		"heightMap": "planets/assets/EE_h.png",
+		"textureMap": "planets/assets/EE_c.png",
+		"minHeight": 56,
+		"maxHeight": 66
+	},
+	"Props": {
+				"details": [
+					    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.306836, "y": 8.636793, "z": 65.33981},
+"rotation": {"x": 284.5206, "y": 239.6806, "z": 304.4208}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": -7.98501, "y": 120.2536, "z": 36.399},
+"rotation": {"x": 342.9319, "y": 37.63014, "z": 75.05545}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.632324, "y": 6.284984, "z": 65.59053},
+"rotation": {"x": 292.0019, "y": 261.2216, "z": 282.9202}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.424756, "y": 4.914583, "z": 65.5825},
+"rotation": {"x": 294.7244, "y": 264.2193, "z": 281.6502}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.376514, "y": 6.423868, "z": 65.26303},
+"rotation": {"x": 298.6696, "y": 267.6515, "z": 280.0808}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.023409, "y": 7.980363, "z": 65.10619},
+"rotation": {"x": 303.9366, "y": 269.327, "z": 281.5167}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.248202, "y": 9.145432, "z": 65.13901},
+"rotation": {"x": 299.3084, "y": 260.2133, "z": 286.765}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.111903, "y": 7.677323, "z": 65.41089},
+"rotation": {"x": 294.5817, "y": 258.8548, "z": 285.7282}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.832278, "y": 8.623755, "z": 65.1642},
+"rotation": {"x": 299.2841, "y": 260.045, "z": 286.8895}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.627312, "y": 6.659472, "z": 65.49748},
+"rotation": {"x": 310.4105, "y": 267.265, "z": 279.9773}
+    },
+						    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.306836, "y": 8.636793, "z": 65.33981},
+"rotation": {"x": 284.5206, "y": 239.6806, "z": 304.4208}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": -7.98501, "y": 120.2536, "z": 36.399},
+"rotation": {"x": 342.9319, "y": 37.63014, "z": 75.05545}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.632324, "y": 6.284984, "z": 65.59053},
+"rotation": {"x": 292.0019, "y": 261.2216, "z": 282.9202}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.424756, "y": 4.914583, "z": 65.5825},
+"rotation": {"x": 294.7244, "y": 264.2193, "z": 281.6502}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.376514, "y": 6.423868, "z": 65.26303},
+"rotation": {"x": 298.6696, "y": 267.6515, "z": 280.0808}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.023409, "y": 7.980363, "z": 65.10619},
+"rotation": {"x": 303.9366, "y": 269.327, "z": 281.5167}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.248202, "y": 9.145432, "z": 65.13901},
+"rotation": {"x": 299.3084, "y": 260.2133, "z": 286.765}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.111903, "y": 7.677323, "z": 65.41089},
+"rotation": {"x": 294.5817, "y": 258.8548, "z": 285.7282}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.832278, "y": 8.623755, "z": 65.1642},
+"rotation": {"x": 299.2841, "y": 260.045, "z": 286.8895}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.627312, "y": 6.659472, "z": 65.49748},
+"rotation": {"x": 310.4105, "y": 267.265, "z": 279.9773}
+    },
+						    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.306836, "y": 8.636793, "z": 65.33981},
+"rotation": {"x": 284.5206, "y": 239.6806, "z": 304.4208}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": -7.98501, "y": 120.2536, "z": 36.399},
+"rotation": {"x": 342.9319, "y": 37.63014, "z": 75.05545}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.632324, "y": 6.284984, "z": 65.59053},
+"rotation": {"x": 292.0019, "y": 261.2216, "z": 282.9202}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.424756, "y": 4.914583, "z": 65.5825},
+"rotation": {"x": 294.7244, "y": 264.2193, "z": 281.6502}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.376514, "y": 6.423868, "z": 65.26303},
+"rotation": {"x": 298.6696, "y": 267.6515, "z": 280.0808}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.023409, "y": 7.980363, "z": 65.10619},
+"rotation": {"x": 303.9366, "y": 269.327, "z": 281.5167}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.248202, "y": 9.145432, "z": 65.13901},
+"rotation": {"x": 299.3084, "y": 260.2133, "z": 286.765}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.111903, "y": 7.677323, "z": 65.41089},
+"rotation": {"x": 294.5817, "y": 258.8548, "z": 285.7282}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.832278, "y": 8.623755, "z": 65.1642},
+"rotation": {"x": 299.2841, "y": 260.045, "z": 286.8895}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.627312, "y": 6.659472, "z": 65.49748},
+"rotation": {"x": 310.4105, "y": 267.265, "z": 279.9773}
+    },
+						    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.306836, "y": 8.636793, "z": 65.33981},
+"rotation": {"x": 284.5206, "y": 239.6806, "z": 304.4208}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": -7.98501, "y": 120.2536, "z": 36.399},
+"rotation": {"x": 342.9319, "y": 37.63014, "z": 75.05545}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.632324, "y": 6.284984, "z": 65.59053},
+"rotation": {"x": 292.0019, "y": 261.2216, "z": 282.9202}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.424756, "y": 4.914583, "z": 65.5825},
+"rotation": {"x": 294.7244, "y": 264.2193, "z": 281.6502}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.376514, "y": 6.423868, "z": 65.26303},
+"rotation": {"x": 298.6696, "y": 267.6515, "z": 280.0808}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.023409, "y": 7.980363, "z": 65.10619},
+"rotation": {"x": 303.9366, "y": 269.327, "z": 281.5167}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.248202, "y": 9.145432, "z": 65.13901},
+"rotation": {"x": 299.3084, "y": 260.2133, "z": 286.765}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.111903, "y": 7.677323, "z": 65.41089},
+"rotation": {"x": 294.5817, "y": 258.8548, "z": 285.7282}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.832278, "y": 8.623755, "z": 65.1642},
+"rotation": {"x": 299.2841, "y": 260.045, "z": 286.8895}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.627312, "y": 6.659472, "z": 65.49748},
+"rotation": {"x": 310.4105, "y": 267.265, "z": 279.9773}
+    },
+						    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.306836, "y": 8.636793, "z": 65.33981},
+"rotation": {"x": 284.5206, "y": 239.6806, "z": 304.4208}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": -7.98501, "y": 120.2536, "z": 36.399},
+"rotation": {"x": 342.9319, "y": 37.63014, "z": 75.05545}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.632324, "y": 6.284984, "z": 65.59053},
+"rotation": {"x": 292.0019, "y": 261.2216, "z": 282.9202}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.424756, "y": 4.914583, "z": 65.5825},
+"rotation": {"x": 294.7244, "y": 264.2193, "z": 281.6502}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.376514, "y": 6.423868, "z": 65.26303},
+"rotation": {"x": 298.6696, "y": 267.6515, "z": 280.0808}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.023409, "y": 7.980363, "z": 65.10619},
+"rotation": {"x": 303.9366, "y": 269.327, "z": 281.5167}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.248202, "y": 9.145432, "z": 65.13901},
+"rotation": {"x": 299.3084, "y": 260.2133, "z": 286.765}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.111903, "y": 7.677323, "z": 65.41089},
+"rotation": {"x": 294.5817, "y": 258.8548, "z": 285.7282}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.832278, "y": 8.623755, "z": 65.1642},
+"rotation": {"x": 299.2841, "y": 260.045, "z": 286.8895}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.627312, "y": 6.659472, "z": 65.49748},
+"rotation": {"x": 310.4105, "y": 267.265, "z": 279.9773}
+    },
+						    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.306836, "y": 8.636793, "z": 65.33981},
+"rotation": {"x": 284.5206, "y": 239.6806, "z": 304.4208}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": -7.98501, "y": 120.2536, "z": 36.399},
+"rotation": {"x": 342.9319, "y": 37.63014, "z": 75.05545}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 3.632324, "y": 6.284984, "z": 65.59053},
+"rotation": {"x": 292.0019, "y": 261.2216, "z": 282.9202}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.424756, "y": 4.914583, "z": 65.5825},
+"rotation": {"x": 294.7244, "y": 264.2193, "z": 281.6502}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.376514, "y": 6.423868, "z": 65.26303},
+"rotation": {"x": 298.6696, "y": 267.6515, "z": 280.0808}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 7.023409, "y": 7.980363, "z": 65.10619},
+"rotation": {"x": 303.9366, "y": 269.327, "z": 281.5167}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.248202, "y": 9.145432, "z": 65.13901},
+"rotation": {"x": 299.3084, "y": 260.2133, "z": 286.765}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.111903, "y": 7.677323, "z": 65.41089},
+"rotation": {"x": 294.5817, "y": 258.8548, "z": 285.7282}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 5.832278, "y": 8.623755, "z": 65.1642},
+"rotation": {"x": 299.2841, "y": 260.045, "z": 286.8895}
+    },
+	    {
+      "path": "BrittleHollow_Body/Sector_BH/Sector_EscapePodCrashSite/Sector_CrashFragment/Interactables_CrashFragment/VisibleFrom_EscapePodCrashSite/GravityCrystals/Prefab_NOM_GravityCrystal (1)",
+"position": {"x": 4.627312, "y": 6.659472, "z": 65.49748},
+"rotation": {"x": 310.4105, "y": 267.265, "z": 279.9773}
+    },
+			{
+				"path": "QuantumMoon_Body/Sector_QuantumMoon/State_EYE/Interactables_EYEState/ConversationPivot/Character_NOM_Solanum/Nomai_ANIM_SkyWatching_Idle",
+"position": {"x": 5.219655, "y": 7.465047, "z": 65.35537},
+"rotation": {"x": 319.3318, "y": 100.4672, "z": 81.48447},
+				"rename": "ManukaExisting"
+			}
+		],
+				"dialogue": [
+			{
+				"radius": 3.0,
+				"xmlFile": "planets/xml/Manuka.xml",
+				"rename": "ManukaDial",
+"position": {"x": 5.219655, "y": 7.465047, "z": 65.35537}
+			}
+		]
+	}
+}

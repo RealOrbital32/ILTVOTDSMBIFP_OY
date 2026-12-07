@@ -1,0 +1,32 @@
+<NomaiObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/text_schema.xsd">
+	<TextBlock>
+		<ID>1</ID>
+		<Text>MANUKA: This outpost was made in hopes of better understanding <![CDATA[<color=purple>The Scramble</color>]]>.</Text>
+	</TextBlock>
+	<TextBlock>
+		<ParentID>1</ParentID>
+		<ID>2</ID>
+		<Text>FEVERFEW: Entering a node in or from <![CDATA[<color=purple>The Scramble</color>]]> distorts spacetime to an unimaginable degree. This inheriting distortion carries over to living beings, cargo, or anything entering a node. This essentially makes a "dimension" of sort.</Text>
+	</TextBlock>
+	<TextBlock>
+		<ParentID>1</ParentID>
+		<ID>3</ID>
+		<Text>ARBOREA: Hypothesis: <![CDATA[<color=purple>The Scramble</color>]]> isn't the only planet of its kind.</Text>
+	</TextBlock>
+	<TextBlock>
+		<ParentID>3</ParentID>
+		<ID>4</ID>
+		<Text>FEVERFEW: <![CDATA[<color=purple>The Scramble</color>]]> occasionally shoots out seeds. Each of these seeds carry a signal on the same frequency. Most of these seeds are launched far into deep space, but one signal still remains orbiting the white dwarf this system calls home; Evaporation. Perhaps this seed tried to infect a planet invisible to us, and instead got captured around said planet?</Text>
+	</TextBlock>
+	<TextBlock>
+		<ParentID>2</ParentID>
+		<ID>5</ID>
+		<Text>MANUKA: In order to further analyze this distortion, we are sending an advanced shuttle with a simplified warp core (in order to evacuate if danger shows itself) inside <![CDATA[<color=purple>The Scramble</color>]]>.</Text>
+	</TextBlock>
+	<TextBlock>
+		<ParentID>4</ParentID>
+		<ID>6</ID>
+		<Text>FEVERFEW: An update; After a couple of months, the signal from deep space has dissapeared. Suppose it fully grew into a node after this period of time?</Text>
+	</TextBlock>
+	
+</NomaiObject>

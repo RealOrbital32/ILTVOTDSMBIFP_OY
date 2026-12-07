@@ -1,0 +1,79 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "ElderCluster",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Orbit": {
+		"staticPosition": {
+			"x": 20000,
+			"y": 20000,
+			"z": -2000
+		},
+		"isStatic": true
+	},
+	"Bramble": {
+		"dimension": {
+			"linksTo": "MutationDenENT",
+			"vinePrefab": "cluster",
+			"radius": 400,
+			"fogDensity": 10,
+			"fogTint": {
+				"r": 137,
+				"g": 127,
+				"b": 92
+			},
+			"allowedEntrances": [
+				1
+			]
+		},
+				"nodes": [
+			{
+				"name": "WombENT",
+				"linksTo": "WombDIM",
+				"scale": 1,
+				"position": {
+					"x": 203.3265,
+					"y": -81.324,
+					"z": 24.32
+				},
+				"possibleExits": [
+					2
+				],
+				"fogTint": {
+				"r": 202,
+				"g": 196,
+				"b": 177
+					}
+				},
+				{
+				"name": "MutationDenENT2",
+				"linksTo": "MutationDen",
+				"scale": 1,
+				"position": {"x": -116.7019, "y": 138.6955, "z": 91.3783},
+				"rotation": {"x": 18.4204, "y": 253.5139, "z": 106.8045},
+				"possibleExits": [
+					2
+				],
+				"fogTint": {
+				"r": 202,
+				"g": 196,
+				"b": 177
+					}
+				},
+				{
+				"name": "FakeoutEntENT",
+				"linksTo": "FakeoutEnt",
+				"scale": 1,
+"position": {"x": 47.41528, "y": -158.301, "z": 115.8426},
+"rotation": {"x": 13.77525, "y": 351.2181, "z": 285.0375},
+				"possibleExits": [
+					1
+				],
+				"fogTint": {
+				"r": 168,
+				"g": 157,
+				"b": 122
+					}
+				}
+			]
+	}
+}

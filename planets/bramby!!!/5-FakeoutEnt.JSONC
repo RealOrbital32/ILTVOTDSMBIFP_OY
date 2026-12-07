@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+  "name": "FakeoutEnt",
+  	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Orbit": {
+		"staticPosition": {
+			"x": 30000,
+			"y": 20000,
+			"z": -2000
+		},
+		"isStatic": true
+	},
+	"Bramble": {
+		"dimension": {
+			"linksTo": "ElderClusterENT",
+			"vinePrefab": "hub",
+			"radius": 200,
+			"fogDensity": 10,
+			"fogTint": {
+        "r": 113,
+        "g": 107,
+        "b": 81
+			},
+			"allowedEntrances": [
+				2
+			]
+		},
+	"nodes": [
+		{
+			"name": "FakeoutEntItselfENT",
+			"linksTo": "FakeoutEnt",
+			"scale": 1,
+			"position": {
+				"x": 203.3265,
+				"y": -81.324,
+				"z": 24.32
+			},
+			"possibleExits": [
+				2
+			],
+			"fogTint": {
+			"r": 202,
+			"g": 196,
+			"b": 177
+			}
+		}
+	]
+  }
+}

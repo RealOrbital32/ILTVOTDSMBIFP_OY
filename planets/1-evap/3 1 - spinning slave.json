@@ -1,0 +1,36 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Spinning Slave",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base": {
+		"surfaceGravity": 6,
+		"surfaceSize": 350,
+		"hasMapMarker": true,
+		"ambientLight": 0.5
+	},
+		"AmbientLights": [
+		{
+			"innerRadius": 190,
+			"outerRadius": 390,
+			"intensity": 1
+		}
+	],
+	"Orbit": {
+		"semiMajorAxis": 1700,
+		"primaryBody": "Anomaly Refinery",
+		"isTidallyLocked": false,
+		"isMoon": true,
+		"siderealPeriod": 5,
+		"axialTilt": 60,
+		"showOrbitLine": false,
+		"eccentricity" : 0,
+		"argumentOfPeriapsis": 130,
+		"trueAnomaly": 180
+	},
+	"HeightMap": {
+		"heightMap": "planets/assets/IA_h.png",
+		"textureMap": "planets/assets/IA_c.png",
+		"minHeight": 350,
+		"maxHeight": 450
+	}
+}

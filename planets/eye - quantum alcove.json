@@ -1,0 +1,55 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Qualcove Eye",
+    "starSystem": "EyeOfTheUniverse",
+	"Base": {
+		"surfaceGravity": 9,
+		"surfaceSize": 313,
+		"hasMapMarker": true,
+		"ambientLight": 0.5
+	},
+	"Orbit": {
+		"isStatic": true,
+		"semiMajorAxis": 6000,
+		"primaryBody": "Eye",
+		"isTidallyLocked": false,
+		"isMoon": false,
+		"inclination": 80,
+		"siderealPeriod": 2.5,
+		"trueAnomaly": 20
+	},
+	"Spawn": {
+		"playerSpawn": {
+"position": {"x": -137.64, "y": -174.1956, "z": 75.6279},
+"rotation": {"x": 32.22689, "y": 94.34506, "z": 190.192},
+			"startWithSuit": true
+		}
+		},
+		"shipSpawn": {
+"position": {"x": -137.64, "y": -174.1956, "z": 75.6279},
+"rotation": {"x": 32.22689, "y": 94.34506, "z": 190.192}
+		},
+	"audioVolumes": [
+		{
+			"audio": "planets/music/ElectrumOutpost.ogg",
+			"loop": true,
+			"track": "music",
+			"radius": 2000
+		}
+	],
+	"Atmosphere": {
+		"hasOxygen": true
+	},
+	"HeightMap": {
+		"metallic": 1.0,
+		"tileBlendMap": "assets/Texture/quoombl.png",
+		"redTile": {
+			"textureTile": "planets/assets/quoom.png", //quoom forever!!!!!!!!!!!!!
+			"normalTile": "planets/assets/quoomnorm.png",
+			"size": 8
+		},
+		"heightMap": "planets/assets/quoomh.png",
+		"minHeight": 180,
+		"maxHeight": 310
+	}
+}

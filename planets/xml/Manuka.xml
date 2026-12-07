@@ -1,0 +1,55 @@
+<DialogueTree xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/dialogue_schema.xsd">
+<NameField>Manuka</NameField>
+
+<DialogueNode>
+<Name>Entry</Name>
+<EntryCondition>DEFAULT</EntryCondition>
+<Dialogue>
+<Page>Someone's here!? SOMEONE'S HERE!?</Page>
+</Dialogue>
+<DialogueOptionsList>
+<DialogueOption>
+<Text>Uh...Hello?</Text>
+<DialogueTarget>IMGOINGINSANE</DialogueTarget>
+</DialogueOption>
+<DialogueOption>
+<Text>Bye.</Text>
+</DialogueOption>
+</DialogueOptionsList>
+</DialogueNode>
+
+<DialogueNode>
+<Name>IMGOINGINSANE</Name>
+<Dialogue>
+<Page>I'VE BEEN STUCK IN THIS DAMN PLANT FOR DAMN YEARS! Please, help me! I BEG!</Page>
+</Dialogue>
+<DialogueTarget>PAIN</DialogueTarget>
+</DialogueNode>
+
+<DialogueNode>
+<Name>PAIN</Name>
+<Dialogue>
+<Page>PLEASE-JUST BLOW UP THE SCRAMBLE, OR ANYTHING TO DESTROY THIS PLACE! I'M GOING INSANE!</Page>
+</Dialogue>
+	<DialogueOptionsList>
+		<DialogueOption>
+			<Text>How would I even-!?</Text>
+			<DialogueTarget>DAMNIT</DialogueTarget>
+		</DialogueOption>
+	</DialogueOptionsList>
+</DialogueNode>
+
+<DialogueNode>
+<Name>DAMNIT</Name>
+<Dialogue>
+<Page>I WILL PUNT YOUR FACE INTO THE CORE OF THE ANCESTOR! YOU CAN DESTROY THE SCRAMBLE, YOU JUST WANT TO KEEP ME STUCK HERE FOR ALL OF ETERNITY! I'LL USE YOUR SPINE AS A SPOON! I'LL RIP OUT YOUR LUNGS AND FEED YOU THEM! I'LL DESTROY YOUR LEGS AND FORCE YOU TO WALK ALL THE WAY UP A MOUNTAIN! I WILL ANIHILATE YOU!</Page>
+<Page>...just leave. This planetoid is going to be destroyed soon enough and my suffering will end.</Page>
+</Dialogue>
+	<DialogueOptionsList>
+		<DialogueOption>
+			<Text>U-uh...bye?</Text>
+		</DialogueOption>
+	</DialogueOptionsList>
+</DialogueNode>
+
+</DialogueTree>

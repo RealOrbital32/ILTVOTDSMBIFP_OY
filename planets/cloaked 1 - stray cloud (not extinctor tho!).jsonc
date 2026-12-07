@@ -1,0 +1,64 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Stray Cloud",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	  "Atmosphere": {
+    "fogDensity": 1,
+    "fogSize": 600.0,
+    "fogTint": {
+      "r": 193,
+      "g": 187,
+      "b": 31,
+      "a": 100
+    },
+	"useAtmosphereShader": true,
+	"allowShipAutoroll": false,
+    "size": 600.0
+},
+	"Base" :
+	{
+		"surfaceGravity" : 0.001,
+		"surfaceSize" : 1
+	},
+	"MapMarker":
+	{
+		"enabled": false
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 2000,
+		"primaryBody" : "Quantum Alcove",
+		"isMoon" : false,
+		"showOrbitLine": false,
+		"eccentricity": 0,
+		"argumentOfPeriapsis": 225,
+		"inclination" : 15,
+		"siderealPeriod" : 7
+	},
+	"Bramble": {
+		"nodes": [
+			{
+				"name": "StrayCloudENT",
+				"linksTo": "ExtinctorDIM",
+				"position": {"x": 0, "y": 0, "z": 0},
+				"rotation": {"x": 0, "y": 0, "z": 0},
+				"fogTint": {
+					"r": 113,
+        			"g": 107,
+    			    "b": 81},	
+				"scale": 0.4
+			}
+		]
+	},
+	"Props": {
+		"details": [
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine1/DB_Bramble_Vine1/State_1/Terrain_TH_Bramble_Vine1", "position": {"x": -12.1358, "y": 0.9683092, "z": 25.1178}, "alignRadial": true, "scale": 2, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine2/DB_Bramble_Vine2/State_1/Terrain_TH_Bramble_Vine2", "position": {"x": -17.70742, "y": 16.99547, "z": 14.18482}, "alignRadial": true, "scale": 3, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine3/DB_Bramble_Vine3/State_1/Terrain_TH_Bramble_Vine3", "position": {"x": -29.48817, "y": 7.219143, "z": 12.57778}, "alignRadial": true, "scale": 3, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine4/DB_Bramble_Vine4/State_1/Terrain_TH_Bramble_Vine4", "position": {"x": -26.01791, "y": -12.10843, "z": 10.1377}, "alignRadial": true, "scale": 3, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine5/DB_Bramble_Vine5/State_1/Terrain_TH_Bramble_Vine5", "position": {"x": -7.821115, "y": -28.14563, "z": 1.006454}, "alignRadial": true, "scale": 3, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine3/DB_Bramble_Vine3/State_1/Terrain_TH_Bramble_Vine3", "position": {"x": 0.521884, "y": -17.48547, "z": -23.3159}, "alignRadial": true, "scale": 3, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine4/DB_Bramble_Vine4/State_1/Terrain_TH_Bramble_Vine4", "position": {"x": 25.99466, "y": -6.218782, "z": -10.89983}, "alignRadial": true, "scale": 3, "keepLoaded": true }
+		]
+	}
+}

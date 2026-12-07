@@ -1,0 +1,51 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Pine Lining",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base" :
+	{
+		"surfaceGravity" : 12,
+		"surfaceSize" : 620,
+		"groundSize": 620
+	},
+	"MapMarker":
+	{
+		"enabled": true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 7000,
+		"primaryBody" : "Evaporation",
+		"isMoon" : false,
+		"eccentricity": 0,
+		"argumentOfPeriapsis": 225,
+		"siderealPeriod" : 7
+	},
+	"Atmosphere": {
+		"size": 760,
+		"fogTint": {
+			"r": 88,
+			"g": 188,
+			"b": 157,
+			"a": 255
+		},
+		"atmosphereTint": {
+			"r": 88,
+			"g": 188,
+			"b": 157,
+			"a": 255
+		},
+		"clouds": {
+			"cloudsPrefab": "giantsDeep",
+			"outerCloudRadius": 750,
+			"innerCloudRadius": 600,
+			"tint": {
+				"r": 88,
+				"g": 188,
+				"b": 157,
+				"a": 255
+			},
+			"texturePath": "planets/assets/PineC.png"
+		}
+	}
+}

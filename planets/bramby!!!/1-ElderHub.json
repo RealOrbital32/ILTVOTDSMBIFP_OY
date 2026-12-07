@@ -1,0 +1,64 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "ElderHub",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Orbit": {
+		"staticPosition": {
+			"x": 10000,
+			"y": 20000,
+			"z": -2000
+		},
+		"isStatic": true
+	},
+	"Bramble": {
+		"dimension": {
+			"linksTo": "ElderENT",
+			"vinePrefab": "hub",
+			"radius": 600,
+			"fogDensity": 10,
+			"fogTint": {
+				"r": 134,
+				"g": 116,
+				"b": 77
+			},
+			"allowedEntrances": [
+				2
+			]
+		},
+		"nodes": [
+			{
+				"name": "ElderClusterENT",
+				"linksTo": "ElderCluster",
+				"scale": 1,
+				"position": {
+					"x": -211.5825,
+					"y": 345.0399,
+					"z": -5.68
+				},
+				"possibleExits": [
+					1
+				],
+				"fogTint": {
+				"r": 137,
+				"g": 127,
+				"b": 92
+					}
+				},
+							{
+				"name": "MutationDenENT",
+				"linksTo": "MutationDen",
+				"scale": 1,
+"position": {"x": 84.0293, "y": 59.5012, "z": 288.4153},
+"rotation": {"x": 60.30838, "y": 136.3521, "z": 336.8799},
+				"possibleExits": [
+					1
+				],
+				"fogTint": {
+				"r": 168,
+				"g": 157,
+				"b": 122
+					}
+				}
+			]
+		}
+}

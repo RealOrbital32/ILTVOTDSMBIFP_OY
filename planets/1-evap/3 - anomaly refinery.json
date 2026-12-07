@@ -1,0 +1,76 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Anomaly Refinery",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base": {
+		"surfaceGravity": 190,
+		"surfaceSize": 220,
+		"hasMapMarker": true,
+		"ambientLight": 0.5
+	},
+	"AmbientLights": [
+		{
+			"innerRadius": 190,
+			"outerRadius": 390,
+			"intensity": 1
+		}
+	],
+	"Orbit": {
+		"semiMajorAxis": 11000,
+		"primaryBody": "Evaporation",
+		"isMoon": false,
+		"siderealPeriod": 4,
+		"trueAnomaly": 40
+	},
+	"Props": {
+		"details": [
+								{
+		"path": "CaveTwin_Body/Sector_CaveTwin/Sector_SouthHemisphere/Sector_EscapePod/Interactables_EscapePod/EscapePod_VisibleFrom_Far/DistressBeaconTransmitter/Props_NOM_Transponder",
+"position": {"x": -281.5075, "y": -28.41934, "z": -119.2256},
+"rotation": {"x": 11.35598, "y": 158.4002, "z": 261.566},
+"scale": 2
+	},
+	{
+		"path": "CaveTwin_Body/Sector_CaveTwin/Sector_SouthHemisphere/Sector_EscapePod/Interactables_EscapePod/EscapePod_VisibleFrom_Far/DistressBeaconTransmitter/LightBeam",
+"position": {"x": -281.5075, "y": -28.41934, "z": -119.2256},
+"rotation": {"x": 11.35598, "y": 158.4002, "z": 261.566},
+				"keepLoaded": true,
+				"scale": 9
+			}
+		],
+				"signals" : 
+		[
+			{
+				"frequency": "Nomai Trailmarkers",
+				"audio": "planets/music/CalibrationSignal.ogg",
+				"name": "Oddity Outpost",
+				"detectionRadius": 50,
+				"identificationRadius": 30,
+"position": {"x": -161.3676, "y": 972.4044, "z": 1407.447}
+			}
+		]
+	},
+	"HeightMap": {
+		"heightMap": "planets/assets/SS_h.png",
+		"textureMap": "planets/assets/SS_c.png",
+		"minHeight": 220,
+		"maxHeight": 350
+			},
+	"Atmosphere": {
+		"size": 360,
+		"fogSize": 360,
+		"useAtmosphereShader": true,
+		"atmosphereTint": {
+			"r": 149,
+			"g": 120,
+			"b": 255,
+			"a": 255
+		},
+		"fogTint": {
+			"r": 149,
+			"g": 120,
+			"b": 255,
+			"a": 255
+		}
+	}
+}

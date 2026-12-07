@@ -1,0 +1,90 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "The Womb",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base" :
+	{
+		"surfaceGravity" : 12,
+		"surfaceSize" : 1800
+	},
+	"MapMarker":
+	{
+		"enabled": true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 17000,
+		"primaryBody" : "Evaporation",
+		"isMoon" : false,
+		"eccentricity": 0,
+		"argumentOfPeriapsis": 225,
+		"siderealPeriod" : 7
+	},
+	"Bramble": {
+		"nodes": [
+			{
+				"name": "ElderENT",
+				"linksTo": "ElderHub",
+				"position": {"x": 0, "y": 0, "z": 0},
+				"rotation": {"x": 0, "y": 0, "z": 0},
+				"fogTint": {
+					"r": 134,
+					"g": 116,
+					"b": 77
+				},
+				"scale": 8
+			}
+		]
+	},
+	"Props": {
+		"details": [
+						{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/IceShard_3/State_1/Vines_Ice_Geo", "position": {"x": 0, "y": 0, "z": 100}, "rotation": {"x": 0, "y": 0, "z": 0}, "scale": 13, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine1/DB_Bramble_Vine1/State_1/Terrain_TH_Bramble_Vine1", "position": {"x": -49.38, "y": 127.2227, "z": -9.813774}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine2/DB_Bramble_Vine2/State_1/Terrain_TH_Bramble_Vine2", "position": {"x": 42.31807, "y": -121.0086, "z": 68.10693}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine3/DB_Bramble_Vine3/State_1/Terrain_TH_Bramble_Vine3", "position": {"x": -98.81757, "y": -92.06648, "z": -14.63225}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine4/DB_Bramble_Vine4/State_1/Terrain_TH_Bramble_Vine4", "position": {"x": -75.87148, "y": 20.24512, "z": 116.2786}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine5/DB_Bramble_Vine5/State_1/Terrain_TH_Bramble_Vine5", "position": {"x": 90.17326, "y": 43.99134, "z": 96.51473}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine3/DB_Bramble_Vine3/State_1/Terrain_TH_Bramble_Vine3", "position": {"x": 123.8342, "y": -36.2485, "z": -53.07655}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+			{ "path": "QuantumMoon_Body/Sector_QuantumMoon/State_DB/Interactables_DBState/DBState_QuantumObjects/DB_Q_Vine4/DB_Bramble_Vine4/State_1/Terrain_TH_Bramble_Vine4", "position": {"x": 21.62696, "y": 90.51161, "z": -100.1898}, "alignRadial": true, "scale": 38, "keepLoaded": true },
+					{
+		"path": "CaveTwin_Body/Sector_CaveTwin/Sector_SouthHemisphere/Sector_EscapePod/Interactables_EscapePod/EscapePod_VisibleFrom_Far/DistressBeaconTransmitter/Props_NOM_Transponder",
+"position": {"x": -161.3676, "y": 972.4044, "z": 1407.447},
+"rotation": {"x": 12.65384, "y": 58.29475, "z": 42.6211},
+"scale": 2
+	},
+	{
+		"path": "CaveTwin_Body/Sector_CaveTwin/Sector_SouthHemisphere/Sector_EscapePod/Interactables_EscapePod/EscapePod_VisibleFrom_Far/DistressBeaconTransmitter/LightBeam",
+"position": {"x": -161.3676, "y": 972.4044, "z": 1407.447},
+"rotation": {"x": 12.65384, "y": 58.29475, "z": 42.6211},
+				"keepLoaded": true,
+				"scale": 9
+			}
+		],
+		"translatorText": [
+				{
+		"type": "whiteboard",
+"position": {"x": -178.987, "y": 963.1879, "z": 1411.513},
+"rotation": {"x": 356.4635, "y": 74.17721, "z": 44.61398}
+				},
+					{
+"position": {"x": -170.2851, "y": 961.5588, "z": 1416.212},
+"rotation": {"x": 16.14503, "y": 54.23738, "z": 42.22972},
+		"xmlFile": "planets/text/outpostScroll.xml",
+		"type": "scroll",
+		"seed": 4421,
+		"rename": "outpostScroll"
+		}
+		],
+		"signals" : 
+		[
+			{
+				"frequency": "Nomai Trailmarkers",
+				"audio": "planets/music/CalibrationSignal.ogg",
+				"name": "Scramble Outpost",
+				"detectionRadius": 50,
+				"identificationRadius": 30,
+"position": {"x": -161.3676, "y": 972.4044, "z": 1407.447}
+			}
+		]
+	}
+}

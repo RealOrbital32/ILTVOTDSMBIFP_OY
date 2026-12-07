@@ -1,0 +1,9 @@
+{
+  "filename": "NewHorizonsConfig.dll",
+  "author": "Orbital 32 (aka Cigtu), Solec, and the OW Modding Discord",
+  "name": "I LET THE VOICES ON THE DISCORD SERVER MAKE BAD IDEAS FOR A STORY MOD (OH YEAH!!!)",
+  "uniqueName": "CigSol.bleh",
+  "version": "1.0.0",
+  "owmlVersion": "2.7.5",
+  "dependencies": [ "xen.NewHorizons" ]
+}

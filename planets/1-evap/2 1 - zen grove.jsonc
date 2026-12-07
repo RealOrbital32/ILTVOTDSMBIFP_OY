@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Zen Grove",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base" :
+	{
+		"surfaceGravity" : 12,
+		"surfaceSize" : 314,
+		"groundSize": 314
+	},
+	"MapMarker":
+	{
+		"enabled": true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 1500,
+		"primaryBody" : "Pine Lining",
+		"isMoon" : false,
+		"eccentricity": 0,
+		"argumentOfPeriapsis": 225,
+		"siderealPeriod" : 7
+	}
+}

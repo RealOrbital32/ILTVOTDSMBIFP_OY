@@ -1,0 +1,82 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Quantum Alcove",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base": {
+		"surfaceGravity": 9,
+		"surfaceSize": 313,
+		"ambientLight": 0.5
+	},
+		"MapMarker":
+	{
+		"enabled": true
+	},
+	"Orbit": {
+		"isStatic": true,
+		"semiMajorAxis": 30000,
+		"isTidallyLocked": false,
+		"primaryBody": "Evaporation",
+		"isMoon": true,
+		"inclination": 80,
+		"siderealPeriod": 2.5,
+		"trueAnomaly": 220
+	},
+	"Cloak": {
+		"radius": 3000
+	},
+	"Volumes": {
+		"notificationVolumes": [
+			{
+				"radius": 4000,
+				"entryNotification": {
+					"displayMessage": "Warning: Approaching unknown unidentifiable object. Proceed with caution.",
+					"duration": 10
+				}
+			}
+		],
+		"audioVolumes": [
+			{
+				"audio": "planets/music/GhostMoon.ogg",
+				"loop": true,
+				"track": "music",
+				"radius": 2000
+			}
+		]
+	},
+	"Props": {
+		"singularities": [
+			{
+				"type": "blackHole",
+				"targetStarSystem": "EyeOfTheUniverse",
+				"horizonRadius": 4,
+				"distortRadius": 5,
+"position": {"x": -0.003981587, "y": 293.3682, "z": 0.004710218}
+			}
+		]
+	},
+	"Atmosphere": {
+		"size": 350,
+		"fogSize": 250,
+		"useAtmosphereShader": true,
+		"hasOxygen": true,
+		"hasTrees": true,
+		"atmosphereTint": {
+			"r": 81,
+			"g": 0,
+			"b": 168,
+			"a": 255
+		},
+		"fogTint": {
+			"r": 81,
+			"g": 0,
+			"b": 168,
+			"a": 255
+		}
+	},
+	"HeightMap": {
+		"heightMap": "planets/assets/blackrockh.png",
+		"textureMap": "planets/assets/blackrock.png",
+		"minHeight": 180,
+		"maxHeight": 310
+	}
+}

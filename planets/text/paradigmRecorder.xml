@@ -1,0 +1,15 @@
+<NomaiObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/text_schema.xsd">
+	<TextBlock>
+		<ID>1</ID>
+		<Text>ARBOREA: This planet is entirely stationary! Or, shall I say, a moon moving very slowly.</Text>		
+	</TextBlock>
+	<TextBlock>
+		<ID>2</ID>
+		<Text>FEVERFEW: This moon seems to be gravitationally entangled with a planet far, far outside of the Evaporation system. This planet, that I will dub <![CDATA[<color=blue>Final Destination</color>]]>, would be safe from any supernova in its way.</Text>
+	</TextBlock>
+	<TextBlock>
+		<ID>3</ID>
+		<Text>FEVERFEW: There also seems to be a <![CDATA[<color=blue>Monolith</color>]]> buried into the ground inside this crater. Any attempts at removing or damaging the surface has no luck. Suppose that we would need an other way to get to this <![CDATA[<color=blue>Monolith</color>]]>?</Text>
+	</TextBlock>
+
+</NomaiObject>

@@ -1,0 +1,59 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "Looping Lachrymose",
+	"starSystem": "Cigtu.ILVONTSMBIFASM(OY)",
+	"Base": {
+		"surfaceGravity": 9,
+		"surfaceSize": 300,
+		"hasMapMarker": true,
+		"ambientLight": 0.5
+	},
+	"Orbit": {
+		"semiMajorAxis": 30000,
+		"primaryBody": "Evaporation",
+		"isTidallyLocked": false,
+		"isMoon": false,
+		"eccentricity" : 0.9
+	},
+	"HeightMap": {
+		"heightMap": "planets/assets/SL_h.png",
+		"textureMap": "planets/assets/SL_c.png",
+		"minHeight": 100,
+		"maxHeight": 350
+	},
+	"Water": {
+		"size": 270,
+			"curve":[
+			{"time": 1, "value":0},
+			{"time": 1.25, "value":0},
+			{"time": 1.36, "value":1},
+			{"time": 3.49, "value":1},
+			{"time": 4, "value":0}
+				]
+				},
+	"Lava": {
+		"size": 400,
+			"curve":[
+			{"time": 0, "value":1},
+			{"time": 1.25, "value":1},
+			{"time": 1.36, "value":0}
+				]
+			},
+	"Atmosphere": {
+		"size": 360,
+		"fogSize": 360,
+		"useAtmosphereShader": true,
+		"atmosphereTint": {
+			"r": 191,
+			"g": 217,
+			"b": 227,
+			"a": 255
+		},
+		"fogTint": {
+			"r": 191,
+			"g": 217,
+			"b": 227,
+			"a": 255
+		}
+	}
+}
